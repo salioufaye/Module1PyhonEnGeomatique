@@ -1,0 +1,15 @@
+
+INFO:root:debut du script de copie des shapefiles
+INFO:root:affichage du shapefile dans la console: gis_osm_natural_a_free_1.shp
+INFO:root:copie du shapefile: gis_osm_natural_a_free_1.shp
+INFO:root:affichage du shapefile dans la console: gis_osm_places_free_1.shp
+INFO:root:copie du shapefile: gis_osm_places_free_1.shp
+INFO:root:affichage du shapefile dans la console: gis_osm_pofw_a_free_1.shp
+INFO:root:copie du shapefile: gis_osm_pofw_a_free_1.shp
+INFO:root:affichage du shapefile dans la console: gis_osm_pofw_free_1.shp
+INFO:root:copie du shapefile: gis_osm_pofw_free_1.shp
+INFO:root:affichage du shapefile dans la console: gis_osm_transport_a_free_1.shp
+INFO:root:copie du shapefile: gis_osm_transport_a_free_1.shp
+INFO:root:affichage du shapefile dans la console: gis_osm_transport_free_1.shp
+INFO:root:copie du shapefile: gis_osm_transport_free_1.shp
+INFO:root:fin du script de copie des shapefiles
